@@ -511,3 +511,6 @@ Today's focus was on enhancing the intelligent data extraction pipeline to bette
 ### Log Entry: 2026-11-28
 Today I focused on implementing the live exchange rate API integration to enhance our multi-currency support feature. By caching daily exchange rates locally in Redis, we can significantly decrease latency when generating cross-border invoices while avoiding hitting third-party rate limits. Next, I plan to write unit tests for edge-case currency pairings and integrate fallback mechanisms in case the primary exchange rate service experiences downtime.
 
+### Log Entry: 2026-11-29
+Today, we focused on refining the payment prediction feature by integrating a lightweight machine learning pipeline to analyze client payment history and flag potential late payments. By training a classification model on historical dataset parameters—such as invoice amount, payment terms, and past delay durations—the application can now assign a risk score to outgoing invoices. The next step is to connect this prediction engine to the main dashboard UI, enabling visual risk alerts and automated follow-up reminders for high-risk clients.
+
