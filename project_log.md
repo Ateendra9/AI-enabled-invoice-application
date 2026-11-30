@@ -514,3 +514,6 @@ Today I focused on implementing the live exchange rate API integration to enhanc
 ### Log Entry: 2026-11-29
 Today, we focused on refining the payment prediction feature by integrating a lightweight machine learning pipeline to analyze client payment history and flag potential late payments. By training a classification model on historical dataset parameters—such as invoice amount, payment terms, and past delay durations—the application can now assign a risk score to outgoing invoices. The next step is to connect this prediction engine to the main dashboard UI, enabling visual risk alerts and automated follow-up reminders for high-risk clients.
 
+### Log Entry: 2026-11-30
+Today, we focused on enhancing the intelligent data extraction pipeline to better process multi-page PDF receipts and complex layout tables. By integrating a hybrid layout-aware parser alongside our LLM prompt engineering, we significantly improved accuracy when extracting line items and tax breakdowns. Moving forward, we plan to implement a confidence-scoring threshold that flags ambiguous line items for user review prior to final invoice generation.
+
