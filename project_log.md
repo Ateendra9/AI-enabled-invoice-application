@@ -526,3 +526,6 @@ Today we focused on enhancing the payment delay prediction module by integrating
 ### Log Entry: 2026-12-04
 Today we focused on optimizing the multi-currency module by introducing a Redis-backed caching strategy for real-time exchange rate data. Fetching conversion rates on every invoice generation request was causing unnecessary latency and hitting third-party API rate limits. By caching daily exchange rates, we significantly improved dashboard rendering speeds while ensuring accurate financial reporting. Moving forward, we plan to implement graceful fallback mechanisms for offline rate estimations when external services are unreachable.
 
+### Log Entry: 2026-12-05
+To improve the reliability of the intelligent data extraction feature, we should implement a multi-pass validation mechanism for low-resolution receipt uploads. By pairing the primary OCR engine with an LLM fallback prompt specifically tailored for fuzzy or distorted text, the application can significantly reduce extraction errors on degraded PDF or image files before passing normalized line items to the database.
+
