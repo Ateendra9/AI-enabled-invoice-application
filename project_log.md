@@ -529,3 +529,6 @@ Today we focused on optimizing the multi-currency module by introducing a Redis-
 ### Log Entry: 2026-12-05
 To improve the reliability of the intelligent data extraction feature, we should implement a multi-pass validation mechanism for low-resolution receipt uploads. By pairing the primary OCR engine with an LLM fallback prompt specifically tailored for fuzzy or distorted text, the application can significantly reduce extraction errors on degraded PDF or image files before passing normalized line items to the database.
 
+### Log Entry: 2026-12-06
+To improve the reliability of our payment prediction feature, we should integrate a rolling average of client payout times into the feature set for the machine learning model. Currently, the model relies mostly on static client data, but adding temporal payment features will significantly reduce false positives when flagging high-risk invoices. Our next milestone will involve updating the feature engineering pipeline and retraining the classification model on updated historical data.
+
