@@ -532,3 +532,6 @@ To improve the reliability of the intelligent data extraction feature, we should
 ### Log Entry: 2026-12-06
 To improve the reliability of our payment prediction feature, we should integrate a rolling average of client payout times into the feature set for the machine learning model. Currently, the model relies mostly on static client data, but adding temporal payment features will significantly reduce false positives when flagging high-risk invoices. Our next milestone will involve updating the feature engineering pipeline and retraining the classification model on updated historical data.
 
+### Log Entry: 2026-12-07
+To improve the accuracy of our intelligent data extraction pipeline, we evaluated several OCR pre-processing techniques to handle low-resolution and skewed receipt images. Next, we plan to fine-tune our LLM parsing prompts to better capture complex line-item details and multi-page invoices, ensuring seamless integration with the automated invoice generation service.
+
