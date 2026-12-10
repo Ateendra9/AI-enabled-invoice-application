@@ -541,3 +541,6 @@ Today we focused on refining the analytics dashboard component to visualize mont
 ### Log Entry: 2026-12-09
 Today, we focused on completing the multi-currency support module by integrating a live exchange rate API. This enhancement allows the invoicing application to dynamically convert receipt line items into the user's primary currency during the OCR extraction process. Moving forward, we plan to implement caching mechanisms for exchange rates to minimize API latency and ensure smooth performance during batch invoice processing.
 
+### Log Entry: 2026-12-10
+Today, we focused on refining the OCR and LLM pipeline to improve table extraction accuracy from multi-page PDF invoices. We implemented enhanced preprocessing steps for scanned receipts and adjusted prompt structures to ensure line items and tax breakdowns are parsed accurately even when formatting varies across vendor formats. Next, we plan to integrate automated validation checks against extracted totals.
+
