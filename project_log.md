@@ -544,3 +544,6 @@ Today, we focused on completing the multi-currency support module by integrating
 ### Log Entry: 2026-12-10
 Today, we focused on refining the OCR and LLM pipeline to improve table extraction accuracy from multi-page PDF invoices. We implemented enhanced preprocessing steps for scanned receipts and adjusted prompt structures to ensure line items and tax breakdowns are parsed accurately even when formatting varies across vendor formats. Next, we plan to integrate automated validation checks against extracted totals.
 
+### Log Entry: 2026-12-11
+To optimize performance for our multi-currency support feature, we are implementing a Redis caching layer for the live exchange rate API integrations. This enhancement reduces redundant external network calls during invoice generation and dashboard rendering, significantly improving response times for international transactions while adhering to rate limits.
+
