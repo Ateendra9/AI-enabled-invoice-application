@@ -568,3 +568,6 @@ Today's focus was on enhancing the OCR and LLM-based invoice parsing pipeline to
 ### Log Entry: 2026-12-18
 Today, we focused on enhancing the payment prediction engine by integrating a historical risk-scoring module that analyzes client payment trends over time. This update allows the system to automatically flag high-risk invoices and surface them directly within the analytics dashboard for proactive follow-ups. Next, we need to optimize the inference speed of this model so that payment risk predictions are calculated instantly during invoice generation without introducing latency to the UI.
 
+### Log Entry: 2026-12-19
+To improve the accuracy of our OCR and LLM data extraction module, we conducted benchmarking tests on low-quality receipt images and identified edge cases where nested tables in PDFs lead to misaligned line items. Moving forward, we plan to refine the prompt engineering for the parser model and integrate an image pre-processing step using sharpening and contrast adjustments to significantly boost field extraction precision before sending payloads to the LLM.
+
