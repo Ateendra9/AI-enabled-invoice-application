@@ -571,3 +571,6 @@ Today, we focused on enhancing the payment prediction engine by integrating a hi
 ### Log Entry: 2026-12-19
 To improve the accuracy of our OCR and LLM data extraction module, we conducted benchmarking tests on low-quality receipt images and identified edge cases where nested tables in PDFs lead to misaligned line items. Moving forward, we plan to refine the prompt engineering for the parser model and integrate an image pre-processing step using sharpening and contrast adjustments to significantly boost field extraction precision before sending payloads to the LLM.
 
+### Log Entry: 2026-12-20
+Today we focused on extending the analytics dashboard to support real-time multi-currency normalization. Previously, revenue visualizer charts aggregated totals directly without converting foreign currency line items, causing skewed metrics for international clients. By integrating our existing live exchange rate API pipeline into the dashboard's aggregation service, historical and pending revenue streams are now dynamically converted to the user's primary base currency. Moving forward, we plan to cache daily exchange rates locally to minimize external API calls and reduce dashboard load latency.
+
