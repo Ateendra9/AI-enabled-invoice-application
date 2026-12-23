@@ -580,3 +580,6 @@ Automated check-in.
 ### Log Entry: 2026-12-22
 Automated check-in.
 
+### Log Entry: 2026-12-23
+To improve data extraction reliability for edge cases, we integrated a fallback mechanism between Tesseract OCR and the LLM parser when dealing with low-resolution or multi-page PDF invoices. This optimization ensures that line item parsing accuracy remains consistently high across varied layout formats, while reducing redundant LLM API calls for clearly legible documents. Moving forward, we plan to validate this pipeline against a broader benchmark dataset of multi-currency receipts.
+
