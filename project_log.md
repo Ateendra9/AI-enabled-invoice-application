@@ -586,3 +586,6 @@ To improve data extraction reliability for edge cases, we integrated a fallback 
 ### Log Entry: 2026-12-24
 To improve the reliability of our multi-currency support, we should implement a robust caching and fallback mechanism for live exchange rate APIs. Currently, if the primary exchange rate service experiences downtime, converting invoice totals in real-time fails, which disrupts the automated generation workflow. By introducing a daily cached rate snapshot alongside a secondary API provider, we can ensure uninterrupted multi-currency invoice processing even during third-party service outages.
 
+### Log Entry: 2026-12-25
+Today, we enhanced the intelligent data extraction pipeline by integrating a hybrid OCR and LLM parsing mechanism. This update significantly improves line-item accuracy for complex PDF invoices with non-standard tabular structures, reducing fallback errors during vendor name and tax amount parsing. Moving forward, we plan to implement caching for live exchange rate APIs to lower response latency during multi-currency invoice rendering.
+
